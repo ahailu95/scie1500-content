@@ -513,7 +513,7 @@ BATCH4 = (
     blank() +
     answer_cell_text('b') +
     blank() +
-    md_cell([r'**(c)** Write the function $f(t)$ where $t$ = day of year, with $f(1) \\approx 9.5$ (January 1 is near the shortest day). Use an appropriate phase shift.']) +
+    md_cell([r'**(c)** Write the function $f(t)$ where $t$ = day of year, with $f(1) \\approx 14.5$ (January 1 is near the longest day). Use an appropriate phase shift.']) +
     blank() +
     md_cell([
         '**Answer (c):**',

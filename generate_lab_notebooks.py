@@ -6278,7 +6278,7 @@ Daylight hours in a southern Australian city vary seasonally. The longest day ha
 
         md("""\
 
-**(c)** Write the function $f(t)$ where $t$ = day of year, with $f(1) \\approx 9.5$ (January 1 is near the shortest day). Use an appropriate phase shift.
+**(c)** Write the function $f(t)$ where $t$ = day of year, with $f(1) \\approx 14.5$ (January 1 is near the longest day). Use an appropriate phase shift.
         """),
 
         md("""\
