@@ -319,7 +319,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Read the data from GitHub (works in Google Colab and local Jupyter)
-url = "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/SCIE1500Materials/Week_1/LabFiles/global-plastics-production.csv"
+url = "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/SCIE1500Materials/Week_1/LabFiles/global-plastics-production.csv"
 gpp = pd.read_csv(url)
 
 # Create time trend and scaled production variables

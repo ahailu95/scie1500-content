@@ -1,8 +1,8 @@
 {
   "courseId": "scie1500_2026_sem1",
   "courseName": "Analytical Methods for Scientists",
-  "version": "3.6.2",
-  "lastUpdated": "2026-10-28",
+  "version": "4.0.0",
+  "lastUpdated": "2026-11-30T12:00:00+08:00",
   "institution": {
     "id": "uwa",
     "name": "University of Western Australia",
@@ -520,7 +520,7 @@
           "title": "GitHub & Assignment Submission Guide",
           "description": "How to submit your assignment using SciQuant and GitHub",
           "type": "reading",
-          "url": "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/STUDENT_GUIDE_GitHub_and_SciQuant.md",
+          "url": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/STUDENT_GUIDE_GitHub_and_SciQuant.md",
           "source": "custom",
           "requiresAuth": false
         }
@@ -1325,35 +1325,35 @@
       "title": "Sample Final Exam 1",
       "description": "Sample final exam based on the previous semester’s paper: Part I (36 MCQ — mathematical methods), Part II (7 MCQ — Python as a mathematical tool), Part III (answer 2 of 4 long-answer questions). No computer needed.",
       "url": "https://ahailu95.github.io/scie1500-content/sample_exam/FinalexamSAMPLE_S2Y26.pdf",
-      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/sample_exam/FinalexamSAMPLE_S2Y26.pdf"
+      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/sample_exam/FinalexamSAMPLE_S2Y26.pdf"
     },
     {
       "id": "sample_exam_answers",
       "title": "Sample Final Exam 1 — Answer Key",
       "description": "Answers to Sample Final Exam 1. Parts I and II give the correct option for all 43 multiple-choice questions with a brief justification for each. Part III gives answer keys only for the four long-answer questions — the final results, not full worked solutions, so you still have to produce the working yourself.",
       "url": "https://ahailu95.github.io/scie1500-content/sample_exam/FinalexamSAMPLE_S2Y26_ANSWERS.pdf",
-      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/sample_exam/FinalexamSAMPLE_S2Y26_ANSWERS.pdf"
+      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/sample_exam/FinalexamSAMPLE_S2Y26_ANSWERS.pdf"
     },
     {
       "id": "sample_exam_2",
       "title": "Sample Final Exam 2",
       "description": "A second sample paper, added in response to requests for more practice. Same three-part structure, mark allocation and timing as Sample Final Exam 1: Part I (36 MCQ), Part II (7 Python MCQ), Part III (answer 2 of 4 long-answer questions). No question repeats one from Sample Final Exam 1.",
       "url": "https://ahailu95.github.io/scie1500-content/sample_exam/FinalexamSAMPLE2_S2Y26.pdf",
-      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/sample_exam/FinalexamSAMPLE2_S2Y26.pdf"
+      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/sample_exam/FinalexamSAMPLE2_S2Y26.pdf"
     },
     {
       "id": "sample_exam_2_answers",
       "title": "Sample Final Exam 2 — Answer Key",
       "description": "Answers to Sample Final Exam 2. Parts I and II give the correct option for all 43 multiple-choice questions with a brief justification for each. Part III gives answer keys only for the four long-answer questions — the final results, not full worked solutions, so you still have to produce the working yourself.",
       "url": "https://ahailu95.github.io/scie1500-content/sample_exam/FinalexamSAMPLE2_S2Y26_ANSWERS.pdf",
-      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/sample_exam/FinalexamSAMPLE2_S2Y26_ANSWERS.pdf"
+      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/sample_exam/FinalexamSAMPLE2_S2Y26_ANSWERS.pdf"
     },
     {
       "id": "exam_study_guide",
       "title": "Final Exam Study Guide",
       "description": "Exam blueprint, week-by-week learning outcomes checklist, formula sheet suggestions (calculus, models, probability, Python quick-reference), common traps, and 5 fully-worked exemplar problems. Revised 22 September 2026: notation aligned with the exam paper and the Python section description corrected — see “What changed in this revision” at the end of the guide. Exam blueprint, marks and structure are unchanged.",
       "url": "https://ahailu95.github.io/scie1500-content/sample_exam/SCIE1500_Study_Guide_S2_2026.html",
-      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/sample_exam/SCIE1500_Study_Guide_S2_2026.html"
+      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/sample_exam/SCIE1500_Study_Guide_S2_2026.html"
     },
     {
       "id": "pre_exam_review_1",
@@ -1408,28 +1408,28 @@
       "title": "Lab Presentation Schedule (Weeks 3–9)",
       "description": "Which group presents in each lab session for Weeks 3–9, and the title of the Problem Brief (Variation A or B) each group is presenting.",
       "url": "https://ahailu95.github.io/scie1500-content/Lab_Presentation_Schedule_Weeks3-9.html",
-      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/Lab_Presentation_Schedule_Weeks3-9.html"
+      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/Lab_Presentation_Schedule_Weeks3-9.html"
     },
     {
       "id": "presentation_rubric",
       "title": "Presentation Marking Rubric",
       "description": "The 20-mark rubric (Problem Formulation, Mathematical Approach, Results & Interpretation, Communication Quality) used to grade your group presentation.",
       "url": "https://ahailu95.github.io/scie1500-content/Presentation_Marking_Rubric.html",
-      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/Presentation_Marking_Rubric.html"
+      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/Presentation_Marking_Rubric.html"
     },
     {
       "id": "markdown_latex_cheatsheet",
       "title": "Markdown & LaTeX Cheatsheet",
       "description": "One page on writing maths in Markdown: inline and block delimiters, fractions, powers, Greek letters, calculus, statistics, matrices and multi-line working. Deliberately limited to notation that renders the same in SciQuant, GitHub and Jupyter.",
       "url": "https://ahailu95.github.io/scie1500-content/Markdown_LaTeX_Cheatsheet.html",
-      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/Markdown_LaTeX_Cheatsheet.html"
+      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/Markdown_LaTeX_Cheatsheet.html"
     },
     {
       "id": "course_reader",
       "title": "SCIE1500 Course Reader",
       "description": "The full course reader: Prologue plus Chapters 1–12, each with worked definitions, examples, a Python lab walkthrough matching that week's notebook, a summary, self-check and exercises with answers. Includes appendices on Python/Jupyter setup and the formula reference, plus an index.",
       "url": "https://ahailu95.github.io/scie1500-content/course_reader/SCIE1500_Course_Reader.pdf",
-      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/main/course_reader/SCIE1500_Course_Reader.pdf"
+      "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/course_reader/SCIE1500_Course_Reader.pdf"
     }
   ],
   "github": {

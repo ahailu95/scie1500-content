@@ -1,11 +1,11 @@
 {
-  "version": "2.3.5",
-  "lastUpdated": "2026-07-21T08:00:00+08:00",
+  "version": "3.0.0",
+  "lastUpdated": "2026-11-30T12:00:00+08:00",
   "courseInfo": {
     "code": "SCIE1500",
     "name": "Analytical Methods for Scientists",
-    "year": 2026,
-    "semester": 2,
+    "year": 2027,
+    "semester": 1,
     "institution": "University of Western Australia",
     "coordinator": "Dr. Atakelty Hailu",
     "contactEmail": "atakelty.hailu@uwa.edu.au",
@@ -13,24 +13,39 @@
     "outlineUrl": "https://handbooks.uwa.edu.au/unitdetails?code=SCIE1500"
   },
   "semesterDates": {
-    "teachingStart": "2026-07-20",
-    "teachingEnd": "2026-10-16",
-    "swotvacStart": "2026-10-19",
-    "swotvacEnd": "2026-10-23",
-    "examsStart": "2026-10-24",
-    "examsEnd": "2026-11-07",
+    "teachingStart": "2027-02-22",
+    "teachingEnd": "2027-05-21",
+    "swotvacStart": "2027-05-24",
+    "swotvacEnd": "2027-05-28",
+    "examsStart": "2027-05-29",
+    "examsEnd": "2027-06-12",
     "breaks": [
       {
         "name": "Mid-Semester Study Break",
-        "start": "2026-08-31",
-        "end": "2026-09-04"
+        "start": "2027-04-12",
+        "end": "2027-04-16"
       }
     ],
     "publicHolidays": [
       {
-        "name": "King's Birthday",
-        "date": "2026-09-28",
-        "notes": "UWA closed — Monday labs affected. Yadav Padhyoti will organise make-up sessions; details announced via LMS."
+        "name": "Labour Day",
+        "date": "2027-03-01",
+        "notes": "UWA closed — Monday labs affected. Make-up sessions will be announced via LMS."
+      },
+      {
+        "name": "Good Friday",
+        "date": "2027-03-26",
+        "notes": "UWA closed — Friday labs affected. Make-up sessions will be announced via LMS."
+      },
+      {
+        "name": "Easter Monday",
+        "date": "2027-03-29",
+        "notes": "UWA closed — Monday labs affected. Make-up sessions will be announced via LMS."
+      },
+      {
+        "name": "ANZAC Day (public holiday in lieu)",
+        "date": "2027-04-26",
+        "notes": "UWA closed — Monday labs affected. Make-up sessions will be announced via LMS."
       }
     ]
   },
