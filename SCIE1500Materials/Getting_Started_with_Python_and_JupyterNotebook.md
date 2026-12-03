@@ -12,45 +12,25 @@ This unit uses **Python**, a general-purpose programming language widely adopted
 
 You will write and run Python code inside **Jupyter Notebook**, an interactive environment that lets you weave documentation (text, equations, images), code, and results into a single document — a `.ipynb` file. Jupyter Notebook is to Python roughly what RStudio is to R: a user-friendly front end that reduces frustration and increases productivity.
 
-### 1.1 Two Ways to Run Jupyter Notebook
+### 1.1 Running Notebooks in Google Colab
 
-You have two options, and both work identically for this unit:
+All lab work in this unit runs in **Google Colab**, a free Jupyter environment in your web browser. There is nothing to install, and it works the same on Windows, macOS, Linux, Chromebooks and lab computers.
 
-| | **Miniconda / Anaconda (Local)** | **Google Colab (Cloud)** |
-|---|---|---|
-| **What it is** | A Python distribution installed on your computer. **Miniconda** is a lightweight version (~200 MB) that includes Python, conda, and pip. **Anaconda** is the full distribution (~3 GB) with hundreds of extra packages you probably won't need. | A free, browser-based Jupyter environment hosted by Google |
-| **Pros** | Works offline; full control over packages; faster for large files | Zero installation; works on any device with a browser; easy sharing via Google Drive |
-| **Cons** | Miniconda: ~200 MB + packages you install; Anaconda: ~3 GB disk space | Needs internet; sessions timeout after inactivity |
-| **Best for** | Regular use on your own laptop | Quick access, Chromebooks, or when you cannot install software |
+1. In the SciQuant app, open a week's lab notebook and tap **Open in Colab**.
+2. Sign in with your UWA Google account.
+3. Run each cell with `Shift+Enter`. Colab comes with `numpy`, `matplotlib`, `pandas` and `sympy` already installed.
 
-**Recommendation:** We recommend **Miniconda** — it is lightweight, fast to install, and includes everything you need to run Jupyter and install the packages used in this unit. Use Google Colab as a backup or for working on shared devices. Full Anaconda also works but is much larger and includes many packages you will not use.
+To start a blank notebook instead, go to [https://colab.research.google.com](https://colab.research.google.com) and choose **File → New notebook**.
 
-### 1.2 Installing Miniconda (Recommended)
+### 1.2 Saving Your Work
 
-1. Go to [https://docs.conda.io/projects/miniconda/en/latest/](https://docs.conda.io/projects/miniconda/en/latest/)
-2. Download the installer for your operating system (Windows, macOS, or Linux)
-3. Run the installer, accepting the default options
-4. Open a terminal (or **Anaconda Prompt** on Windows) and install Jupyter:
-   ```
-   conda install jupyter numpy matplotlib pandas
-   ```
-5. Launch Jupyter Notebook by typing:
-   ```
-   jupyter notebook
-   ```
+A notebook opened from the app is a temporary copy: close the tab without saving and your changes are gone. Before you start typing, choose **File → Save a copy in Drive**. Colab puts that copy in the **Colab Notebooks** folder of your Google Drive and keeps saving it as you work.
 
-> **Already have Anaconda?** That works too — Anaconda already includes Jupyter and all the packages above. Launch it from Anaconda Navigator or the terminal.
+Colab disconnects after a while without activity. Your saved copy is safe, but re-run the cells from the top before carrying on.
 
-With either Miniconda or Anaconda, you get `conda` — a package manager that makes installing additional packages easy (e.g. `conda install sympy`).
+To submit a worksheet, choose **File → Download → Download .ipynb** and upload that file to the LMS.
 
-### 1.3 Using Google Colab
-
-1. Go to [https://colab.research.google.com](https://colab.research.google.com)
-2. Sign in with your Google account
-3. Click **New Notebook** or upload a `.ipynb` file from your computer
-4. Colab comes with `numpy`, `matplotlib`, `pandas`, and `sympy` pre-installed
-
-### 1.4 The Learning Curve
+### 1.3 The Learning Curve
 
 With sustained effort, Python is straightforward to learn — especially if you focus on the subset of the language we use in this unit. Start early in the semester, build your knowledge gradually, and remember: the investment pays off well beyond this course. Previous experience shows that students who feel lost in the first week become confident users by mid-semester.
 
@@ -65,22 +45,9 @@ When you open a Jupyter Notebook, you see an interface with **cells**. There are
 
 A new cell is a Code cell by default. Change it to Markdown using the dropdown menu in the toolbar.
 
-### 2.1 Setting Up a Working Directory
+### 2.1 Keeping Your Work Organised
 
-Organise your files sensibly. A recommended structure:
-
-```
-Documents/
-  └── SCIE1500/
-        ├── Week_0/
-        │     └── Week0_Intro_Python.ipynb
-        ├── Week_1/
-        │     └── Week1_Functions_Complete.ipynb
-        └── Week_2/
-              └── Week2_Exponential_Logarithmic.ipynb
-```
-
-In Jupyter Notebook (Miniconda or Anaconda), navigate to your folder using the file browser that opens in your web browser when you launch the application. In Colab, upload notebooks or connect to Google Drive.
+Every copy you save goes to the **Colab Notebooks** folder in your Google Drive. Give each one a clear name with **File → Rename**, for example `Week01_Lab.ipynb`, `Week02_Lab.ipynb`. The lab data files are read straight from the web, so you never need to upload them.
 
 ### 2.2 Quick Test
 
@@ -356,12 +323,10 @@ df.columns           # list column names
 
 **(F) Google Colab Guide:** Introduction to using Colab notebooks: [https://colab.research.google.com/notebooks/intro.ipynb](https://colab.research.google.com/notebooks/intro.ipynb).
 
-**(G) Miniconda Download & Documentation:** Lightweight Python installer (recommended): [https://docs.conda.io/projects/miniconda/](https://docs.conda.io/projects/miniconda/). For full Anaconda: [https://docs.anaconda.com/](https://docs.anaconda.com/).
+**(G) Real Python:** High-quality tutorials on a wide range of topics: [https://realpython.com/](https://realpython.com/). Search for specific topics as you need them.
 
-**(H) Real Python:** High-quality tutorials on a wide range of topics: [https://realpython.com/](https://realpython.com/). Search for specific topics as you need them.
+**(H) YouTube:** Search for "Python for beginners Jupyter Notebook" for video walkthroughs. Corey Schafer's Python tutorials are widely recommended.
 
-**(I) YouTube:** Search for "Python for beginners Jupyter Notebook" for video walkthroughs. Corey Schafer's Python tutorials are widely recommended.
-
-**(J) Stack Overflow:** When you encounter an error, search for the error message at [https://stackoverflow.com/](https://stackoverflow.com/). Chances are someone has had the same problem.
+**(I) Stack Overflow:** When you encounter an error, search for the error message at [https://stackoverflow.com/](https://stackoverflow.com/). Chances are someone has had the same problem.
 
 The key is to **learn how to look for answers** — that skill will serve you well beyond this semester.

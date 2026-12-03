@@ -7,7 +7,6 @@
     "version": "1.0",
     "date": "2026"
   },
-
   "sections": [
     {
       "id": 1,
@@ -16,62 +15,31 @@
       "subsections": [
         {
           "id": "1.1",
-          "title": "Two Ways to Run Jupyter Notebook",
-          "options": [
-            {
-              "name": "Miniconda (Local, Recommended)",
-              "description": "A lightweight Python installer (~200 MB) that includes Python, conda, and pip. Install only the packages you need.",
-              "pros": ["Lightweight (~200 MB)", "Works offline", "Full control over packages", "Faster for large files"],
-              "cons": ["Requires installing packages separately (easy via conda)", "Installation needed"],
-              "best_for": "Regular use on your own laptop (recommended)"
-            },
-            {
-              "name": "Anaconda (Local, Full)",
-              "description": "The full Python distribution (~3 GB) with hundreds of pre-installed packages. Most students won't need the extras.",
-              "pros": ["Works offline", "Everything pre-installed", "Includes Anaconda Navigator GUI"],
-              "cons": ["Requires ~3 GB disk space", "Many unneeded packages"],
-              "best_for": "Users who prefer a GUI launcher or want all packages pre-installed"
-            },
-            {
-              "name": "Google Colab (Cloud)",
-              "description": "A free, browser-based Jupyter environment hosted by Google.",
-              "pros": ["Zero installation", "Works on any device with a browser", "Easy sharing via Google Drive"],
-              "cons": ["Needs internet", "Sessions timeout after inactivity"],
-              "best_for": "Quick access, Chromebooks, or when you cannot install software"
-            }
-          ],
-          "recommendation": "We recommend Miniconda — it is lightweight, fast to install, and includes everything you need. Use Google Colab as a backup. Full Anaconda also works but is much larger."
-        },
-        {
-          "id": "1.2",
-          "title": "Installing Miniconda (Recommended)",
+          "title": "Running Notebooks in Google Colab",
+          "content": "All lab work in this unit runs in Google Colab, a free Jupyter environment in the web browser. Nothing to install; works on any device. Do not recommend installing Python, Miniconda, Anaconda or local Jupyter.",
           "steps": [
-            "Go to https://docs.conda.io/projects/miniconda/en/latest/",
-            "Download the installer for your operating system (Windows, macOS, or Linux)",
-            "Run the installer, accepting the default options",
-            "Open a terminal (or Anaconda Prompt on Windows) and run: conda install jupyter numpy matplotlib pandas",
-            "Launch Jupyter Notebook by typing: jupyter notebook"
-          ],
-          "note": "Already have Anaconda? That works too — it already includes Jupyter and all the packages above. With either Miniconda or Anaconda, you get conda — a package manager that makes installing additional packages easy (e.g. conda install sympy)."
-        },
-        {
-          "id": "1.3",
-          "title": "Using Google Colab",
-          "steps": [
-            "Go to https://colab.research.google.com",
-            "Sign in with your Google account",
-            "Click New Notebook or upload a .ipynb file",
-            "Colab comes with numpy, matplotlib, pandas, and sympy pre-installed"
+            "In the SciQuant app, open a lab notebook and tap Open in Colab",
+            "Sign in with your UWA Google account",
+            "Run each cell with Shift+Enter; numpy, matplotlib, pandas and sympy are pre-installed"
           ]
         },
         {
-          "id": "1.4",
+          "id": "1.2",
+          "title": "Saving Your Work",
+          "steps": [
+            "A notebook opened from the app is a temporary copy: choose File → Save a copy in Drive before typing",
+            "Saved copies go to the Colab Notebooks folder in Google Drive",
+            "After Colab disconnects, re-run the cells from the top",
+            "To submit a worksheet: File → Download → Download .ipynb, then upload to the LMS"
+          ]
+        },
+        {
+          "id": "1.3",
           "title": "The Learning Curve",
           "advice": "Start early, build knowledge gradually. The investment pays off beyond this course. Students who feel lost in Week 0 become confident users by mid-semester."
         }
       ]
     },
-
     {
       "id": 2,
       "title": "The Jupyter Notebook Environment",
@@ -92,14 +60,8 @@
       "subsections": [
         {
           "id": "2.1",
-          "title": "Recommended Directory Structure",
-          "structure": {
-            "Documents/SCIE1500/": {
-              "Week_0/": ["Week0_Intro_Python.ipynb"],
-              "Week_1/": ["Week1_Functions_Complete.ipynb"],
-              "Week_2/": ["Week2_Exponential_Logarithmic.ipynb"]
-            }
-          }
+          "title": "Keeping Your Work Organised",
+          "advice": "Saved copies go to the Colab Notebooks folder in Google Drive; rename each with File → Rename (e.g. Week01_Lab.ipynb). Lab data files are read from the web, so nothing needs uploading."
         },
         {
           "id": "2.2",
@@ -109,7 +71,6 @@
         }
       ]
     },
-
     {
       "id": 3,
       "title": "Python Basics",
@@ -118,10 +79,26 @@
           "id": "3.1",
           "title": "Python as a Calculator",
           "examples": [
-            {"code": "2 + 2", "result": "4", "operation": "addition"},
-            {"code": "2 * 3", "result": "6", "operation": "multiplication"},
-            {"code": "9 ** 2", "result": "81", "operation": "exponentiation"},
-            {"code": "2 ** 0.5", "result": "1.4142...", "operation": "square root"}
+            {
+              "code": "2 + 2",
+              "result": "4",
+              "operation": "addition"
+            },
+            {
+              "code": "2 * 3",
+              "result": "6",
+              "operation": "multiplication"
+            },
+            {
+              "code": "9 ** 2",
+              "result": "81",
+              "operation": "exponentiation"
+            },
+            {
+              "code": "2 ** 0.5",
+              "result": "1.4142...",
+              "operation": "square root"
+            }
           ]
         },
         {
@@ -153,11 +130,26 @@
           "id": "3.6",
           "title": "Data Types",
           "types": [
-            {"type": "int", "example": "x = 5"},
-            {"type": "float", "example": "x = 5.0"},
-            {"type": "str", "example": "x = \"hello\""},
-            {"type": "bool", "example": "x = True"},
-            {"type": "list", "example": "x = [1, 2, 3]"}
+            {
+              "type": "int",
+              "example": "x = 5"
+            },
+            {
+              "type": "float",
+              "example": "x = 5.0"
+            },
+            {
+              "type": "str",
+              "example": "x = \"hello\""
+            },
+            {
+              "type": "bool",
+              "example": "x = True"
+            },
+            {
+              "type": "list",
+              "example": "x = [1, 2, 3]"
+            }
           ],
           "check_type": "type(x)"
         },
@@ -167,22 +159,49 @@
           "categories": [
             {
               "category": "Arithmetic",
-              "operators": ["+", "-", "*", "/", "**", "//", "%"],
-              "examples": ["7 // 2 → 3 (floor division)", "7 % 2 → 1 (remainder)"]
+              "operators": [
+                "+",
+                "-",
+                "*",
+                "/",
+                "**",
+                "//",
+                "%"
+              ],
+              "examples": [
+                "7 // 2 → 3 (floor division)",
+                "7 % 2 → 1 (remainder)"
+              ]
             },
             {
               "category": "Comparison",
-              "operators": ["==", "!=", ">", "<", ">=", "<="],
+              "operators": [
+                "==",
+                "!=",
+                ">",
+                "<",
+                ">=",
+                "<="
+              ],
               "example": "5 > 3 → True"
             },
             {
               "category": "Logical",
-              "operators": ["and", "or", "not"],
+              "operators": [
+                "and",
+                "or",
+                "not"
+              ],
               "example": "(5 > 3) and (2 < 1) → False"
             },
             {
               "category": "Assignment",
-              "operators": ["=", "+=", "-=", "*="],
+              "operators": [
+                "=",
+                "+=",
+                "-=",
+                "*="
+              ],
               "example": "x += 1 is shorthand for x = x + 1"
             }
           ],
@@ -196,38 +215,76 @@
         }
       ]
     },
-
     {
       "id": 4,
       "title": "Importing Modules and Key Packages",
       "import_statements": [
-        {"statement": "import math", "purpose": "standard math library"},
-        {"statement": "import numpy as np", "purpose": "numerical arrays"},
-        {"statement": "import matplotlib.pyplot as plt", "purpose": "plotting"},
-        {"statement": "import sympy as sp", "purpose": "symbolic maths"}
+        {
+          "statement": "import math",
+          "purpose": "standard math library"
+        },
+        {
+          "statement": "import numpy as np",
+          "purpose": "numerical arrays"
+        },
+        {
+          "statement": "import matplotlib.pyplot as plt",
+          "purpose": "plotting"
+        },
+        {
+          "statement": "import sympy as sp",
+          "purpose": "symbolic maths"
+        }
       ],
       "subsections": [
         {
           "id": "4.1",
           "title": "The math Module",
           "constants": [
-            {"name": "math.pi", "value": "3.141592653589793"},
-            {"name": "math.e", "value": "2.718281828459045"}
+            {
+              "name": "math.pi",
+              "value": "3.141592653589793"
+            },
+            {
+              "name": "math.e",
+              "value": "2.718281828459045"
+            }
           ],
           "functions": [
-            {"name": "math.sqrt(x)", "description": "square root"},
-            {"name": "math.log(x)", "description": "natural logarithm (base e)"},
-            {"name": "math.log10(x)", "description": "base-10 logarithm"}
+            {
+              "name": "math.sqrt(x)",
+              "description": "square root"
+            },
+            {
+              "name": "math.log(x)",
+              "description": "natural logarithm (base e)"
+            },
+            {
+              "name": "math.log10(x)",
+              "description": "base-10 logarithm"
+            }
           ]
         },
         {
           "id": "4.2",
           "title": "NumPy — Arrays and Vectorised Operations",
           "key_functions": [
-            {"name": "np.array([...])", "description": "create array from list"},
-            {"name": "np.linspace(start, stop, n)", "description": "n equally spaced values from start to stop"},
-            {"name": "np.arange(start, stop, step)", "description": "values with given step size"},
-            {"name": "np.round(arr, decimals)", "description": "round array values"}
+            {
+              "name": "np.array([...])",
+              "description": "create array from list"
+            },
+            {
+              "name": "np.linspace(start, stop, n)",
+              "description": "n equally spaced values from start to stop"
+            },
+            {
+              "name": "np.arange(start, stop, step)",
+              "description": "values with given step size"
+            },
+            {
+              "name": "np.round(arr, decimals)",
+              "description": "round array values"
+            }
           ],
           "vectorised_example": {
             "code": "temps_F = np.array([0, 68, 97, 112, 134])\ntemps_C = (temps_F - 32) * (5/9)\nprint(np.round(temps_C, 2))",
@@ -252,14 +309,22 @@
           "id": "4.4",
           "title": "Finding Help",
           "methods": [
-            {"command": "help(function)", "description": "detailed documentation"},
-            {"command": "function?", "description": "quick help (Jupyter only)"},
-            {"command": "dir(module)", "description": "list everything in a module"}
+            {
+              "command": "help(function)",
+              "description": "detailed documentation"
+            },
+            {
+              "command": "function?",
+              "description": "quick help (Jupyter only)"
+            },
+            {
+              "command": "dir(module)",
+              "description": "list everything in a module"
+            }
           ]
         }
       ]
     },
-
     {
       "id": 5,
       "title": "Defining Your Own Functions",
@@ -270,7 +335,6 @@
       },
       "note": "Starting from Week 0, you will define Python functions to represent scientific models."
     },
-
     {
       "id": 6,
       "title": "Working with Data — A Quick Preview",
@@ -288,37 +352,94 @@
         }
       ]
     },
-
     {
       "id": 7,
       "title": "Common Mistakes and How to Avoid Them",
       "mistakes": [
-        {"mistake": "Missing parentheses", "wrong": "print \"hello\"", "correct": "print(\"hello\")"},
-        {"mistake": "Wrong case", "wrong": "Print(\"hello\")", "correct": "print(\"hello\")"},
-        {"mistake": "Wrong exponent operator", "wrong": "2^3", "correct": "2**3 (caret is XOR in Python)"},
-        {"mistake": "Indentation error", "wrong": "Mixing tabs and spaces", "correct": "Use 4 spaces consistently"},
-        {"mistake": "Forgetting to import", "wrong": "np.array([1,2]) without import", "correct": "Add import numpy as np at the top"}
+        {
+          "mistake": "Missing parentheses",
+          "wrong": "print \"hello\"",
+          "correct": "print(\"hello\")"
+        },
+        {
+          "mistake": "Wrong case",
+          "wrong": "Print(\"hello\")",
+          "correct": "print(\"hello\")"
+        },
+        {
+          "mistake": "Wrong exponent operator",
+          "wrong": "2^3",
+          "correct": "2**3 (caret is XOR in Python)"
+        },
+        {
+          "mistake": "Indentation error",
+          "wrong": "Mixing tabs and spaces",
+          "correct": "Use 4 spaces consistently"
+        },
+        {
+          "mistake": "Forgetting to import",
+          "wrong": "np.array([1,2]) without import",
+          "correct": "Add import numpy as np at the top"
+        }
       ]
     },
-
     {
       "id": 8,
       "title": "Python–R Quick Reference",
       "comparisons": [
-        {"task": "Print a value", "python": "print(x)", "r": "print(x)"},
-        {"task": "Square root", "python": "math.sqrt(x) or np.sqrt(x)", "r": "sqrt(x)"},
-        {"task": "Natural log", "python": "math.log(x) or np.log(x)", "r": "log(x)"},
-        {"task": "Create array/vector", "python": "np.array([1,2,3])", "r": "c(1,2,3)"},
-        {"task": "Sequence of values", "python": "np.linspace(0,10,50)", "r": "seq(0,10,length=50)"},
-        {"task": "Read CSV", "python": "pd.read_csv(\"file.csv\")", "r": "read.csv(\"file.csv\")"},
-        {"task": "Plot", "python": "plt.plot(x, y)", "r": "plot(x, y)"},
-        {"task": "Define a function", "python": "def f(x): return x**2", "r": "f = function(x) x^2"},
-        {"task": "Get help", "python": "help(func)", "r": "?func or help(func)"},
-        {"task": "List module contents", "python": "dir(module)", "r": "ls(\"package:pkg\")"}
+        {
+          "task": "Print a value",
+          "python": "print(x)",
+          "r": "print(x)"
+        },
+        {
+          "task": "Square root",
+          "python": "math.sqrt(x) or np.sqrt(x)",
+          "r": "sqrt(x)"
+        },
+        {
+          "task": "Natural log",
+          "python": "math.log(x) or np.log(x)",
+          "r": "log(x)"
+        },
+        {
+          "task": "Create array/vector",
+          "python": "np.array([1,2,3])",
+          "r": "c(1,2,3)"
+        },
+        {
+          "task": "Sequence of values",
+          "python": "np.linspace(0,10,50)",
+          "r": "seq(0,10,length=50)"
+        },
+        {
+          "task": "Read CSV",
+          "python": "pd.read_csv(\"file.csv\")",
+          "r": "read.csv(\"file.csv\")"
+        },
+        {
+          "task": "Plot",
+          "python": "plt.plot(x, y)",
+          "r": "plot(x, y)"
+        },
+        {
+          "task": "Define a function",
+          "python": "def f(x): return x**2",
+          "r": "f = function(x) x^2"
+        },
+        {
+          "task": "Get help",
+          "python": "help(func)",
+          "r": "?func or help(func)"
+        },
+        {
+          "task": "List module contents",
+          "python": "dir(module)",
+          "r": "ls(\"package:pkg\")"
+        }
       ]
     }
   ],
-
   "resources": [
     {
       "id": "A",
@@ -357,12 +478,6 @@
       "description": "Interactive introduction to using Colab notebooks."
     },
     {
-      "id": "G",
-      "title": "Miniconda / Anaconda Documentation",
-      "url": "https://docs.conda.io/projects/miniconda/",
-      "description": "Miniconda download and setup (recommended). For full Anaconda: docs.anaconda.com"
-    },
-    {
       "id": "H",
       "title": "Real Python",
       "url": "https://realpython.com/",
@@ -381,22 +496,46 @@
       "description": "Search for error messages. Someone has almost certainly had the same problem."
     }
   ],
-
   "lab_notebook_connections": {
     "week0": {
       "notebook": "Week0_Intro_Python.ipynb",
-      "topics": ["Python syntax", "data types", "operators", "importing modules", "arrays", "plotting"],
-      "prerequisites_from_this_guide": ["Sections 2-4"]
+      "topics": [
+        "Python syntax",
+        "data types",
+        "operators",
+        "importing modules",
+        "arrays",
+        "plotting"
+      ],
+      "prerequisites_from_this_guide": [
+        "Sections 2-4"
+      ]
     },
     "week1": {
       "notebook": "Week1_Functions_Complete.ipynb",
-      "topics": ["Defining functions", "linear functions", "quadratic functions", "plotting models"],
-      "prerequisites_from_this_guide": ["Section 5 (defining functions)", "Section 4.3 (plotting)"]
+      "topics": [
+        "Defining functions",
+        "linear functions",
+        "quadratic functions",
+        "plotting models"
+      ],
+      "prerequisites_from_this_guide": [
+        "Section 5 (defining functions)",
+        "Section 4.3 (plotting)"
+      ]
     },
     "week2": {
       "notebook": "Week2_Exponential_Logarithmic.ipynb",
-      "topics": ["Euler's number e", "exponential growth/decay", "logarithms", "np.exp(), np.log()"],
-      "prerequisites_from_this_guide": ["Section 4.1 (math.e, math.log)", "Section 4.2 (NumPy functions)"]
+      "topics": [
+        "Euler's number e",
+        "exponential growth/decay",
+        "logarithms",
+        "np.exp(), np.log()"
+      ],
+      "prerequisites_from_this_guide": [
+        "Section 4.1 (math.e, math.log)",
+        "Section 4.2 (NumPy functions)"
+      ]
     }
   }
 }

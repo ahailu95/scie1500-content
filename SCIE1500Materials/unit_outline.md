@@ -94,7 +94,7 @@ The SciQuant Assistant is a purpose-built learning application for this unit. It
 
 - **Practice Questions** — Multiple-choice and open-ended practice problems with progressive hints, step-by-step solutions, and the ability to ask the AI tutor for guidance on any specific question. The system tracks your attempts and encourages you to try before revealing solutions.
 
-- **Jupyter Notebook Integration** — Lab notebooks can be viewed directly in the app, or opened in Google Colab or your local Anaconda installation for interactive coding. When you open a notebook in Google Colab, you are working on a temporary copy—any changes you make (e.g. your code, outputs, and notes) will be lost when you close the tab unless you save. Use **File → Save a copy in Drive** to save your work to your personal Google Drive (this works automatically with your UWA Google account). Optionally, you can use **File → Save a copy as a GitHub Gist** to create a shareable code snippet; this requires a free GitHub account and is **not required** for this unit.
+- **Jupyter Notebook Integration** — Lab notebooks can be viewed directly in the app, or opened in Google Colab for interactive coding. When you open a notebook in Google Colab, you are working on a temporary copy—any changes you make (e.g. your code, outputs, and notes) will be lost when you close the tab unless you save. Use **File → Save a copy in Drive** to save your work to your personal Google Drive (this works automatically with your UWA Google account).
 
 - **STEM Tools** — A suite of standalone scientific tools available at any time, including:
   - Scientific calculator with expression history
@@ -408,13 +408,12 @@ The unit uses Python for its lab exercises, but no prior knowledge of Python or 
 
 **SciQuant Assistant**: The SciQuant app is the primary platform for accessing lesson content, practice questions, and lab materials. Download and install the app following the instructions in the "Getting Started with SciQuant" section above.
 
-**Python/Anaconda**: Python will be used for lab exercises and can be accessed through UniApps. If you wish to install Python on your own laptop, we recommend **Miniconda** rather than the full Anaconda distribution—it is a smaller, faster download that includes everything you need for this unit (Python, Jupyter Notebook, and the `conda` package manager) without the many extra packages you will not use. When downloading, make sure you select the installer that matches your computer's operating system (Windows, macOS, or Linux) and processor chip (e.g. Intel/AMD vs. Apple Silicon on Mac, or 64-bit vs. ARM on Windows). Installation instructions are included in the app. It is also possible to run lab notebooks through Google Colab (Google's cloud service for Jupyter notebooks); instructions on how to do that are in the General Computational Resources section of the LMS. The SciQuant app provides direct links to open lab notebooks in both Google Colab and your local Anaconda/Miniconda installation. There will be a discussion of software-related issues in the first lab session.
+**Python and Google Colab**: All lab work runs in **Google Colab**, Google's free cloud service for Jupyter notebooks, so there is nothing to install. Every lab notebook in the SciQuant app has an **"Open in Colab"** button; sign in with your UWA Google account. The *Getting Started with Python and Jupyter Notebook* guide in Week 0 walks through it, and the first lab session covers it too.
 
 **Saving your work in Google Colab**: When you open a lab notebook via Google Colab, you are working on a temporary copy hosted on Google's servers. **Your edits, code outputs, and notes are not saved automatically**—if you close the browser tab without saving, your work will be lost. To keep your work:
 
 - **Save a copy in Drive** (recommended): Go to **File → Save a copy in Drive**. This saves the notebook to your Google Drive under a "Colab Notebooks" folder. Since UWA provides you with a Google account, this works immediately with no additional setup. You can return to your saved copy at any time from Google Drive.
-- **Save a copy as a GitHub Gist** (optional — not required for this unit): Go to **File → Save a copy as a GitHub Gist**. A Gist is a lightweight way to share code snippets online. This requires a free GitHub account (https://github.com/signup); if you do not have one, this option will prompt you to sign in or create one. You do **not** need a GitHub account for this unit — use Save a copy in Drive as your primary saving method.
-- **Download**: Go to **File → Download → Download .ipynb** to save the notebook file to your computer. You can reopen it later in Colab, Anaconda, or any Jupyter environment.
+- **Download**: Go to **File → Download → Download .ipynb** to save the notebook file to your computer. This is the file you upload to the LMS for worksheet submissions.
 
 ### Communicating with Instructors and Others
 

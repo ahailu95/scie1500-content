@@ -1,8 +1,8 @@
 {
   "courseId": "scie1500_2026_sem1",
   "courseName": "Analytical Methods for Scientists",
-  "version": "4.0.0",
-  "lastUpdated": "2026-11-30T12:00:00+08:00",
+  "version": "4.1.0",
+  "lastUpdated": "2026-12-03T12:00:00+08:00",
   "institution": {
     "id": "uwa",
     "name": "University of Western Australia",
@@ -88,6 +88,16 @@
           "description": "Copyable code examples for Week 0 - BODMAS, exponents, functions, and more",
           "type": "reading",
           "url": "asset://SCIE1500Materials/code_snippets_interactive.html",
+          "source": "custom",
+          "requiresAuth": false
+        },
+        {
+          "id": "w0_markdown_latex_cheatsheet",
+          "title": "Markdown & LaTeX Cheatsheet",
+          "description": "How to write maths in notebook text cells: fractions, powers, Greek letters and multi-line working. Keep it open while you write up your labs and worksheets.",
+          "type": "reading",
+          "url": "https://ahailu95.github.io/scie1500-content/Markdown_LaTeX_Cheatsheet.html",
+          "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/Markdown_LaTeX_Cheatsheet.html",
           "source": "custom",
           "requiresAuth": false
         }
@@ -512,15 +522,6 @@
           "description": "Copyable code examples for Week 4 - Differentiation and rates of change",
           "type": "reading",
           "url": "asset://SCIE1500Materials/code_snippets_interactive.html",
-          "source": "custom",
-          "requiresAuth": false
-        },
-        {
-          "id": "w4_github_guide",
-          "title": "GitHub & Assignment Submission Guide",
-          "description": "How to submit your assignment using SciQuant and GitHub",
-          "type": "reading",
-          "url": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/STUDENT_GUIDE_GitHub_and_SciQuant.md",
           "source": "custom",
           "requiresAuth": false
         }
@@ -1431,43 +1432,5 @@
       "url": "https://ahailu95.github.io/scie1500-content/course_reader/SCIE1500_Course_Reader.pdf",
       "fallbackUrl": "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/course_reader/SCIE1500_Course_Reader.pdf"
     }
-  ],
-  "github": {
-    "org": "SCIE1500-2026-S1",
-    "repoPattern": "week{week}-worksheet-{team}",
-    "worksheetFiles": [
-      "WORKSHEET.md"
-    ],
-    "privateFiles": {
-      "REFLECTION.md": [
-        1,
-        9,
-        10,
-        11,
-        12
-      ],
-      "PEER_CONTRIBUTION.md": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
-      ]
-    },
-    "privateRepoPattern": "private-{username}",
-    "totalWeeks": 12,
-    "assignments": [
-      {
-        "id": "assignment1",
-        "title": "Assignment 1: Coverage weeks 1 to 4",
-        "repoPattern": "SCIE1500-A1-S1-2026-{username}",
-        "files": [
-          "ANSWERS.md"
-        ],
-        "dueDate": "2026-04-01"
-      }
-    ]
-  }
+  ]
 }

@@ -318,7 +318,7 @@ As analytical scientists, we don't just calculate—we **visualize**. The lab ex
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Read the data from GitHub (works in Google Colab and local Jupyter)
+# Read the data from GitHub (works in Google Colab)
 url = "https://raw.githubusercontent.com/ahailu95/scie1500-content/s1-2027/SCIE1500Materials/Week_1/LabFiles/global-plastics-production.csv"
 gpp = pd.read_csv(url)
 
